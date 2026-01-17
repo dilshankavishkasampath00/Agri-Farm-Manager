@@ -7,13 +7,13 @@ import { getStorage } from "firebase/storage";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyA9ubRu5xMtxXLajJXloc5_Wvrq8JRS39A",
-  authDomain: "agri-7cb95.firebaseapp.com",
-  projectId: "agri-7cb95",
-  storageBucket: "agri-7cb95.firebasestorage.app",
-  messagingSenderId: "289073235179",
-  appId: "1:289073235179:web:8727232884f47b11b3aaae",
-  measurementId: "G-C9K7FZ2BVC"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
